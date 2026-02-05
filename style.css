@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.1)),
+              url('https://static.wikia.nocookie.net/eldenring/images/2/2f/Lake-of-Rot-Elden-Ring-Featured-Image-v2.jpg/revision/latest?cb=20230410001405');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  font-family: sans-serif;
+}
+
+
+.navbar {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  color: rgb(238, 37, 37);
+  font-size: 34px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  color: rgb(252, 90, 26);
+  text-shadow: 0 0 15px rgb(247, 98, 167);
+}
+
+
+.search-bar {
+  margin-left: 20px;
+}
+
+.search-bar input[type="text"] {
+  padding: 6px;
+  width: 180px;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+}
+
+.search-bar input::placeholder {
+  color: #ddd;
+}
+
+.search-bar button {
+  padding: 6px 10px;
+  margin-left: 5px;
+  border: none;
+  background-color: rgb(238, 37, 37);
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: rgb(252, 90, 26);
+  text-shadow: 0 0 10px rgb(247, 98, 167);
+}
+
+
+.side-text {
+  display: flex;
+  margin-left: auto;
+}
+
+.side-text a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #5eff00;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.side-text a:hover {
+  color: rgb(252, 0, 0);
+  text-shadow: 0 0 10px rgb(253, 122, 183);
+}
+
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+  .side-text {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background: rgba(0,0,0,0.8);
+    flex-direction: column;
+    width: 200px;
+    display: none;
+    padding: 10px;
+  }
+
+  .side-text a {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  #menu-toggle:checked ~ .side-text {
+    display: flex;
+  }
+}
+
+.content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 50px;
+  margin: 10px 0;
+}
